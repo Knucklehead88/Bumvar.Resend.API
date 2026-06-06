@@ -1,0 +1,83 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Environment files
+.env
+.env.*
+
+# Secrets
+appsettings.Development.json
+secrets.json
+
+# User Secrets
+**/secrets.json
+
+# Azure
+.publishsettings
+
+# IIS Express
+iisexpress/
+
+# Test Results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Node (if using frontend assets)
+node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated files
+Generated/
+
+# SQLite databases (if applicable)
+*.db
+*.sqlite
+*.sqlite3
